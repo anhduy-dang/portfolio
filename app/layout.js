@@ -25,12 +25,21 @@ export function generateMetadata() {
 }
 
 export const viewport = {
-  themeColor: "#FAF8F4",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#FAF8F4" },
+    { media: "(prefers-color-scheme: dark)", color: "#1C1B19" },
+  ],
 };
+
+// Đặt chế độ sáng/tối trước khi trang hiển thị để không bị nháy màu
+const themeScript = `(function(){try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t}catch(e){}})()`;
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="vi">
+    <html lang="vi" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body className={font.className}>{children}</body>
     </html>
   );

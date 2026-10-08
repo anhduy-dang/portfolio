@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import ThemeToggle from "@/components/ThemeToggle";
 
 const links = [
   { href: "#gioi-thieu", label: "Giới thiệu" },
@@ -29,24 +30,28 @@ export default function Navbar({ logoSrc, name }) {
           <span>{name}</span>
         </a>
 
-        <button
-          className="nav__toggle"
-          aria-label={open ? "Đóng menu" : "Mở menu"}
-          aria-expanded={open}
-          onClick={() => setOpen((v) => !v)}
-        >
-          <span />
-          <span />
-          <span />
-        </button>
+        <div className="nav__actions">
+          <nav className={`nav__links ${open ? "is-open" : ""}`}>
+            {links.map((l) => (
+              <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
+                {l.label}
+              </a>
+            ))}
+          </nav>
 
-        <nav className={`nav__links ${open ? "is-open" : ""}`}>
-          {links.map((l) => (
-            <a key={l.href} href={l.href} onClick={() => setOpen(false)}>
-              {l.label}
-            </a>
-          ))}
-        </nav>
+          <ThemeToggle />
+
+          <button
+            className="nav__toggle"
+            aria-label={open ? "Đóng menu" : "Mở menu"}
+            aria-expanded={open}
+            onClick={() => setOpen((v) => !v)}
+          >
+            <span />
+            <span />
+            <span />
+          </button>
+        </div>
       </div>
     </header>
   );
