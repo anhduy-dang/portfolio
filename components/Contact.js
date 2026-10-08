@@ -2,12 +2,11 @@ import profile from "@/data/profile.json";
 import { mailtoLink } from "@/lib/site";
 
 export default function Contact() {
-  const { email, phone, linkedin, zalo } = profile.contact;
+  const { email, phone, linkedin } = profile.contact;
   const items = [
     { label: "Email", value: email, href: `mailto:${email}` },
     { label: "Điện thoại", value: phone, href: `tel:${phone.replace(/\s+/g, "")}` },
-    { label: "LinkedIn", value: linkedin.replace(/^https?:\/\/(www\.)?/, ""), href: linkedin, external: true },
-    { label: "Zalo", value: zalo, href: `https://zalo.me/${zalo.replace(/\s+/g, "")}`, external: true },
+    { label: "LinkedIn", value: linkedin.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, ""), href: linkedin, external: true },
   ];
 
   return (
