@@ -1,45 +1,40 @@
 {
   "updated": "10/2026",
+  "departments": [
+    "Công nghệ",
+    "Sản phẩm",
+    "Dữ liệu",
+    "Marketing",
+    "Kinh doanh",
+    "Nhân sự",
+    "Pháp chế",
+    "Tài chính",
+    "Kế toán"
+  ],
   "jobs": [
     {
-      "title": "Senior Backend Engineer",
+      "title": "Database Administration (DBA)",
       "department": "Công nghệ",
       "location": "Hà Nội",
-      "type": "Toàn thời gian · Hybrid",
-      "description": "Thiết kế và phát triển các dịch vụ backend quy mô lớn, phục vụ hàng triệu người dùng.",
-      "applyLink": "https://example.com/ung-tuyen/senior-backend-engineer"
+      "type": "Toàn thời gian",
+      "description": "Quản trị, vận hành và tối ưu hệ thống cơ sở dữ liệu, đảm bảo hiệu năng, an toàn và tính sẵn sàng cao cho các sản phẩm của Tập đoàn.",
+      "applyLink": "https://careers.onemount.com/jobs/1072"
     },
     {
-      "title": "Product Designer",
-      "department": "Sản phẩm",
+      "title": "Solution Architect (Senior Expert/Manager)",
+      "department": "Công nghệ",
       "location": "Hà Nội",
-      "type": "Toàn thời gian · Tại văn phòng",
-      "description": "Thiết kế trải nghiệm người dùng cho ứng dụng di động và web, phối hợp chặt chẽ với Product Manager và kỹ sư.",
-      "applyLink": ""
+      "type": "Toàn thời gian",
+      "description": "Thiết kế kiến trúc giải pháp tổng thể cho các hệ thống, định hướng công nghệ và đồng hành cùng các đội ngũ kỹ thuật triển khai.",
+      "applyLink": "https://careers.onemount.com/jobs/1049"
     },
     {
-      "title": "Product Manager",
-      "department": "Sản phẩm",
-      "location": "TP. Hồ Chí Minh",
-      "type": "Toàn thời gian · Hybrid",
-      "description": "Định hướng sản phẩm, xác định ưu tiên và dẫn dắt đội ngũ đưa tính năng mới ra thị trường.",
-      "applyLink": ""
-    },
-    {
-      "title": "Data Analyst",
-      "department": "Dữ liệu",
+      "title": "SAP ABAP (Senior/ Expert)",
+      "department": "Công nghệ",
       "location": "Hà Nội",
-      "type": "Toàn thời gian · Tại văn phòng",
-      "description": "Phân tích dữ liệu kinh doanh, xây dựng dashboard và đưa ra khuyến nghị dựa trên số liệu.",
-      "applyLink": "https://example.com/ung-tuyen/data-analyst"
-    },
-    {
-      "title": "Chuyên viên Marketing",
-      "department": "Marketing",
-      "location": "TP. Hồ Chí Minh",
-      "type": "Toàn thời gian · Tại văn phòng",
-      "description": "Lên kế hoạch và triển khai các chiến dịch truyền thông đa kênh cho sản phẩm.",
-      "applyLink": ""
+      "type": "Toàn thời gian",
+      "description": "Phát triển, tùy biến và tối ưu các chương trình ABAP trên hệ thống SAP, phối hợp cùng đội ngũ nghiệp vụ để đáp ứng yêu cầu doanh nghiệp.",
+      "applyLink": "https://careers.onemount.com/jobs/1132"
     }
   ]
 }
