@@ -20,14 +20,15 @@ Mở `data/jobs.json`. File có dạng:
 ```json
 {
   "updated": "10/2026",
+  "departments": ["Công nghệ", "Sản phẩm", "Dữ liệu", "Marketing", "..."],
   "jobs": [
     {
-      "title": "Senior Backend Engineer",
+      "title": "Database Administration (DBA)",
       "department": "Công nghệ",
       "location": "Hà Nội",
-      "type": "Toàn thời gian · Hybrid",
+      "type": "Toàn thời gian",
       "description": "Mô tả ngắn về vị trí.",
-      "applyLink": "https://link-ung-tuyen.com"
+      "applyLink": "https://careers.onemount.com/jobs/1072"
     }
   ]
 }
@@ -36,10 +37,11 @@ Mở `data/jobs.json`. File có dạng:
 **Các bước:**
 
 1. Sửa `"updated"` thành tháng mới, ví dụ `"11/2026"` → website hiện "Cập nhật tháng 11/2026".
-2. Mỗi vị trí là một khối `{ ... }`. Muốn **thêm** vị trí: sao chép một khối, dán vào, sửa nội dung. Muốn **xoá**: xoá cả khối đó.
-3. Ý nghĩa từng dòng:
+2. `"departments"` là danh sách các nút lọc phòng ban (Công nghệ, Sản phẩm, Dữ liệu, Marketing, Kinh doanh, Nhân sự, Pháp chế, Tài chính, Kế toán). Các nút này luôn hiển thị, kể cả khi tháng đó chưa có vị trí nào thuộc phòng ban đó. Muốn thêm hoặc bớt nút lọc thì sửa danh sách này.
+3. Mỗi vị trí là một khối `{ ... }`. Muốn **thêm** vị trí: sao chép một khối, dán vào, sửa nội dung. Muốn **xoá**: xoá cả khối đó.
+4. Ý nghĩa từng dòng:
    - `title` – tên vị trí
-   - `department` – phòng ban. Bộ lọc trên website được tạo tự động từ các phòng ban này, nên hãy viết thống nhất (ví dụ luôn là "Công nghệ", không lúc "Công nghệ" lúc "Cong nghe").
+   - `department` – phòng ban. Hãy viết **giống hệt** một tên trong `"departments"` (ví dụ đúng là "Công nghệ", không phải "Cong nghe") thì bộ lọc mới nhận đúng. Nếu viết một tên chưa có trong danh sách, website sẽ tự thêm nút lọc cho tên đó.
    - `location` – địa điểm
    - `type` – hình thức làm việc
    - `description` – mô tả ngắn

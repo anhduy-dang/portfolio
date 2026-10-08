@@ -8,9 +8,14 @@ export default function Jobs({ data, email }) {
   const [filter, setFilter] = useState(ALL);
   const jobs = data.jobs || [];
 
+  // Danh sách phòng ban lấy từ "departments" trong jobs.json,
+  // cộng thêm phòng ban nào có trong job mà chưa được liệt kê
   const departments = useMemo(
-    () => [ALL, ...Array.from(new Set(jobs.map((j) => j.department).filter(Boolean)))],
-    [jobs]
+    () => [
+      ALL,
+      ...Array.from(new Set([...(data.departments || []), ...jobs.map((j) => j.department)].filter(Boolean))),
+    ],
+    [data.departments, jobs]
   );
   const visible = filter === ALL ? jobs : jobs.filter((j) => j.department === filter);
 
@@ -26,7 +31,7 @@ export default function Jobs({ data, email }) {
         <h2>Vị trí tuyển dụng tháng này</h2>
         <p className="jobs__updated">Cập nhật tháng {data.updated}</p>
 
-        {jobs.length > 0 && (
+        {departments.length > 1 && (
           <div className="filters" role="group" aria-label="Lọc theo phòng ban">
             {departments.map((d) => (
               <button
@@ -43,7 +48,10 @@ export default function Jobs({ data, email }) {
 
         {visible.length === 0 ? (
           <p className="jobs__empty">
-            Hiện chưa có vị trí nào. Bạn vẫn có thể gửi CV cho tôi qua phần Liên hệ bên dưới!
+            {filter === ALL
+              ? "Hiện chưa có vị trí nào."
+              : `Tháng này chưa có vị trí nào thuộc mảng ${filter}.`}{" "}
+            Bạn vẫn có thể gửi CV cho tôi qua phần Liên hệ bên dưới!
           </p>
         ) : (
           <div className="jobs">
