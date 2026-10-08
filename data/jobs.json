@@ -1,0 +1,45 @@
+{
+  "updated": "10/2026",
+  "jobs": [
+    {
+      "title": "Senior Backend Engineer",
+      "department": "Công nghệ",
+      "location": "Hà Nội",
+      "type": "Toàn thời gian · Hybrid",
+      "description": "Thiết kế và phát triển các dịch vụ backend quy mô lớn, phục vụ hàng triệu người dùng.",
+      "applyLink": "https://example.com/ung-tuyen/senior-backend-engineer"
+    },
+    {
+      "title": "Product Designer",
+      "department": "Sản phẩm",
+      "location": "Hà Nội",
+      "type": "Toàn thời gian · Tại văn phòng",
+      "description": "Thiết kế trải nghiệm người dùng cho ứng dụng di động và web, phối hợp chặt chẽ với Product Manager và kỹ sư.",
+      "applyLink": ""
+    },
+    {
+      "title": "Product Manager",
+      "department": "Sản phẩm",
+      "location": "TP. Hồ Chí Minh",
+      "type": "Toàn thời gian · Hybrid",
+      "description": "Định hướng sản phẩm, xác định ưu tiên và dẫn dắt đội ngũ đưa tính năng mới ra thị trường.",
+      "applyLink": ""
+    },
+    {
+      "title": "Data Analyst",
+      "department": "Dữ liệu",
+      "location": "Hà Nội",
+      "type": "Toàn thời gian · Tại văn phòng",
+      "description": "Phân tích dữ liệu kinh doanh, xây dựng dashboard và đưa ra khuyến nghị dựa trên số liệu.",
+      "applyLink": "https://example.com/ung-tuyen/data-analyst"
+    },
+    {
+      "title": "Chuyên viên Marketing",
+      "department": "Marketing",
+      "location": "TP. Hồ Chí Minh",
+      "type": "Toàn thời gian · Tại văn phòng",
+      "description": "Lên kế hoạch và triển khai các chiến dịch truyền thông đa kênh cho sản phẩm.",
+      "applyLink": ""
+    }
+  ]
+}
