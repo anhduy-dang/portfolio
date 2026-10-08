@@ -1,0 +1,166 @@
+{
+  "title": "Bạn có hợp văn hóa One Mount không?",
+  "intro": "6 câu hỏi nhanh để khám phá phong cách làm việc của bạn – và xem bạn sẽ toả sáng ở đâu tại One Mount.",
+  "startLabel": "Bắt đầu",
+  "disclaimer": "Chỉ để giải trí – không ảnh hưởng đến hồ sơ ứng tuyển của bạn.",
+  "types": [
+    {
+      "id": "A",
+      "name": "Người Kiến tạo",
+      "icon": "💡",
+      "tagline": "Bạn nhìn thấy cơ hội ở nơi người khác thấy vấn đề.",
+      "description": "Hợp với môi trường xây sản phẩm mới, nơi thử nghiệm nhanh được khuyến khích."
+    },
+    {
+      "id": "B",
+      "name": "Người Đồng đội",
+      "icon": "🤝",
+      "tagline": "Với bạn, đi xa là phải đi cùng nhau.",
+      "description": "Bạn là chất keo của mọi đội nhóm, hợp với những vai trò cần phối hợp nhiều bên."
+    },
+    {
+      "id": "C",
+      "name": "Người Về đích",
+      "icon": "🎯",
+      "tagline": "Cam kết là phải làm tới.",
+      "description": "Bạn mang lại sự rõ ràng và kết quả, hợp với môi trường tăng trưởng nhanh, đề cao hiệu quả."
+    },
+    {
+      "id": "D",
+      "name": "Người Thấu hiểu",
+      "icon": "❤️",
+      "tagline": "Bạn luôn bắt đầu từ con người.",
+      "description": "Bạn hợp với những vai trò tạo ra trải nghiệm tốt hơn cho hàng triệu người dùng."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Sếp giao cho bạn một dự án chưa ai làm bao giờ. Phản ứng đầu tiên của bạn?",
+      "answers": [
+        {
+          "type": "A",
+          "text": "Hào hứng, phác ngay vài hướng đi mới"
+        },
+        {
+          "type": "B",
+          "text": "Rủ vài đồng nghiệp ngồi bàn cùng"
+        },
+        {
+          "type": "C",
+          "text": "Chốt mục tiêu, deadline rồi chia việc"
+        },
+        {
+          "type": "D",
+          "text": "Tìm hiểu xem người dùng cuối thật sự cần gì"
+        }
+      ]
+    },
+    {
+      "question": "Cuộc họp có hai luồng ý kiến trái chiều. Bạn sẽ…",
+      "answers": [
+        {
+          "type": "A",
+          "text": "Đề xuất phương án thứ ba chưa ai nghĩ tới"
+        },
+        {
+          "type": "B",
+          "text": "Lắng nghe đủ hai phía để tìm điểm chung"
+        },
+        {
+          "type": "C",
+          "text": "Đưa số liệu ra để chốt nhanh"
+        },
+        {
+          "type": "D",
+          "text": "Hỏi: phương án nào tốt hơn cho khách hàng?"
+        }
+      ]
+    },
+    {
+      "question": "Bạn thấy tự hào nhất khi…",
+      "answers": [
+        {
+          "type": "A",
+          "text": "Thử một điều mới và nó chạy được"
+        },
+        {
+          "type": "B",
+          "text": "Cả team cùng về đích"
+        },
+        {
+          "type": "C",
+          "text": "Hoàn thành đúng cam kết, vượt chỉ tiêu"
+        },
+        {
+          "type": "D",
+          "text": "Nghe người dùng nói \"sản phẩm này giúp tôi nhiều lắm\""
+        }
+      ]
+    },
+    {
+      "question": "Một dự án không thành công. Bạn sẽ…",
+      "answers": [
+        {
+          "type": "A",
+          "text": "Coi đó là bài học và thử ngay cách khác"
+        },
+        {
+          "type": "B",
+          "text": "Cùng team nhìn lại, không đổ lỗi cho ai"
+        },
+        {
+          "type": "C",
+          "text": "Nhận phần trách nhiệm của mình và lên kế hoạch khắc phục"
+        },
+        {
+          "type": "D",
+          "text": "Quay lại hỏi người dùng xem mình đã hiểu sai ở đâu"
+        }
+      ]
+    },
+    {
+      "question": "Môi trường làm việc lý tưởng của bạn là nơi…",
+      "answers": [
+        {
+          "type": "A",
+          "text": "Được tự do thử nghiệm"
+        },
+        {
+          "type": "B",
+          "text": "Đồng nghiệp luôn sẵn sàng hỗ trợ nhau"
+        },
+        {
+          "type": "C",
+          "text": "Mục tiêu rõ ràng, ghi nhận theo kết quả"
+        },
+        {
+          "type": "D",
+          "text": "Gần khách hàng, thấy được tác động thật"
+        }
+      ]
+    },
+    {
+      "question": "Ngày đầu đi làm, bạn mang theo…",
+      "answers": [
+        {
+          "type": "A",
+          "text": "Cuốn sổ ghi ý tưởng"
+        },
+        {
+          "type": "B",
+          "text": "Ít bánh kẹo mời cả team"
+        },
+        {
+          "type": "C",
+          "text": "To-do list đã lên sẵn"
+        },
+        {
+          "type": "D",
+          "text": "Điện thoại cài sẵn các app của công ty để trải nghiệm thử"
+        }
+      ]
+    }
+  ],
+  "closing": "Dù bạn thuộc kiểu nào, One Mount đều cần những người như bạn.",
+  "shareText": "Mình là {name} – còn bạn?"
+}

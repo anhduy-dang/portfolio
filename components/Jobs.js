@@ -25,7 +25,7 @@ export default function Jobs({ data, email }) {
       : `mailto:${email}?subject=${encodeURIComponent(`Ứng tuyển – ${job.title}`)}`;
 
   return (
-    <section id="vi-tri" className="section">
+    <section id="vi-tri" className="section section--alt">
       <div className="container">
         <p className="eyebrow">Cơ hội nghề nghiệp</p>
         <h2>Vị trí tuyển dụng tháng này</h2>

@@ -35,7 +35,7 @@ export default function Contact() {
   ].filter(Boolean);
 
   return (
-    <section id="lien-he" className="section section--alt">
+    <section id="lien-he" className="section">
       <div className="container contact">
         <div>
           <p className="eyebrow">Liên hệ</p>
