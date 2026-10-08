@@ -56,13 +56,13 @@ Mở `data/jobs.json`. File có dạng:
 
 ## 2. Thay logo
 
-Hiện website đang dùng logo chữ tạm `public/logo.svg` (chữ "AD").
+Hiện website đang dùng logo chữ tạm `public/logo.svg` (chữ "DA").
 
 1. Chuẩn bị file logo, đặt tên đúng là **`logo.png`** (nên là ảnh vuông, tối thiểu 256×256 px, nền trong suốt càng tốt).
 2. Tải file lên thư mục **`public/`** (trên GitHub: vào thư mục `public` → **Add file** → **Upload files**).
 3. Xong! Website tự động dùng `logo.png` cho cả góc trái thanh menu và biểu tượng trên tab trình duyệt (favicon).
 
-Muốn quay lại logo chữ: xoá `public/logo.png`. Muốn đổi chữ trong logo tạm: mở `public/logo.svg` và sửa chữ `AD`.
+Muốn quay lại logo chữ: xoá `public/logo.png`. Muốn đổi chữ trong logo tạm: mở `public/logo.svg` và sửa chữ `DA`.
 
 > Trình duyệt có thể lưu favicon cũ một thời gian – nếu chưa thấy logo mới trên tab, hãy thử mở bằng tab ẩn danh.
 
