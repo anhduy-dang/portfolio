@@ -1,8 +1,7 @@
 import profile from "@/data/profile.json";
-import { mailtoLink } from "@/lib/site";
 
 export default function Contact() {
-  const { email, phone, linkedin } = profile.contact;
+  const { email, phone, linkedin, zalo } = profile.contact;
   const items = [
     { label: "Email", value: email, href: `mailto:${email}` },
     { label: "Điện thoại", value: phone, href: `tel:${phone.replace(/\s+/g, "")}` },
@@ -19,8 +18,13 @@ export default function Contact() {
             Bạn quan tâm đến một vị trí, muốn tìm hiểu về công ty hay chỉ đơn giản là muốn kết nối? Đừng ngại nhắn
             cho tôi.
           </p>
-          <a href={mailtoLink(email, "Kết nối từ website")} className="btn btn--primary">
-            Gửi email cho tôi
+          <a
+            href={`https://zalo.me/${zalo.replace(/\s+/g, "")}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn--primary"
+          >
+            Gửi tin nhắn cho tôi
           </a>
         </div>
         <ul className="contact__list">
