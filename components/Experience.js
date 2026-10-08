@@ -2,7 +2,7 @@ import experience from "@/data/experience.json";
 
 export default function Experience() {
   return (
-    <section id="kinh-nghiem" className="section section--alt">
+    <section id="kinh-nghiem" className="section">
       <div className="container">
         <p className="eyebrow">Kinh nghiệm</p>
         <h2>Hành trình làm nghề</h2>

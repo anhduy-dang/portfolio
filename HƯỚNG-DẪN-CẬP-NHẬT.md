@@ -8,6 +8,7 @@ Mọi nội dung của website nằm trong thư mục **`data/`**. Bạn chỉ c
 | `data/profile.json` | Họ tên, chức danh, câu giới thiệu, ảnh đại diện, thông tin liên hệ |
 | `data/about.json` | Phần "Giới thiệu": các đoạn văn, giá trị, giới thiệu công ty |
 | `data/experience.json` | Phần "Kinh nghiệm" (timeline) |
+| `data/quiz.json` | Quiz "Bạn có hợp văn hóa One Mount không?" |
 
 > Cách sửa nhanh nhất: mở file trên GitHub → bấm biểu tượng bút chì ✏️ → sửa → bấm **Commit changes**. Vercel sẽ tự cập nhật website sau khoảng 1–2 phút.
 
@@ -77,7 +78,20 @@ Muốn quay lại logo chữ: xoá `public/logo.png`. Muốn đổi chữ trong 
 
 ---
 
-## 4. Xem thử trên máy (không bắt buộc)
+## 4. Sửa quiz
+
+Mở `data/quiz.json`:
+
+- `title`, `intro`, `startLabel`, `disclaimer`: tiêu đề, lời giới thiệu, chữ trên nút bắt đầu và dòng ghi chú dưới nút.
+- `types`: 4 kiểu kết quả. Mỗi kiểu có `id` (A, B, C, D), `name`, `icon` (emoji), `tagline` và `description`. **Thứ tự trong danh sách này cũng là thứ tự ưu tiên khi hòa điểm** (kiểu đứng trước thắng).
+- `questions`: danh sách câu hỏi. Mỗi câu có `question` và 4 `answers`; mỗi đáp án có `text` và `type` (đáp án đó cộng 1 điểm cho kiểu nào: A, B, C hoặc D).
+  - Muốn thêm câu: sao chép một khối câu hỏi rồi sửa. Thanh tiến độ (1/6, 2/6…) tự đổi theo số câu.
+- `closing`: dòng luôn hiện ở cuối màn kết quả.
+- `shareText`: câu khi chia sẻ kết quả; `{name}` sẽ được thay bằng tên kiểu, ví dụ "Mình là Người Kiến tạo – còn bạn?".
+
+Quiz chạy hoàn toàn trên trình duyệt của người làm: không lưu và không gửi câu trả lời đi đâu.
+
+## 5. Xem thử trên máy (không bắt buộc)
 
 Cần cài [Node.js](https://nodejs.org) trước, sau đó:
 
@@ -88,7 +102,7 @@ npm run dev
 
 Mở http://localhost:3000 để xem.
 
-## 5. Deploy lên Vercel (lần đầu)
+## 6. Deploy lên Vercel (lần đầu)
 
 1. Đăng nhập https://vercel.com bằng tài khoản GitHub (gói miễn phí).
 2. **Add New → Project** → chọn repository này → **Deploy** (giữ nguyên cài đặt mặc định).
