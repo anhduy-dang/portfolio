@@ -82,12 +82,11 @@ Muốn quay lại logo chữ: xoá `public/logo.png`. Muốn đổi chữ trong 
 
 Mở `data/quiz.json`:
 
-- `title`, `intro`, `startLabel`, `disclaimer`: tiêu đề, lời giới thiệu, chữ trên nút bắt đầu và dòng ghi chú dưới nút.
+- `title`, `introIcon`, `intro`, `startLabel`, `disclaimer`: tiêu đề, icon vui nhộn đứng trước lời giới thiệu (một emoji bất kỳ, để trống `""` nếu không muốn), lời giới thiệu, chữ trên nút bắt đầu và dòng ghi chú dưới nút.
 - `types`: 4 kiểu kết quả. Mỗi kiểu có `id` (A, B, C, D), `name`, `icon` (emoji), `tagline` và `description`. **Thứ tự trong danh sách này cũng là thứ tự ưu tiên khi hòa điểm** (kiểu đứng trước thắng).
 - `questions`: danh sách câu hỏi. Mỗi câu có `question` và 4 `answers`; mỗi đáp án có `text` và `type` (đáp án đó cộng 1 điểm cho kiểu nào: A, B, C hoặc D).
   - Muốn thêm câu: sao chép một khối câu hỏi rồi sửa. Thanh tiến độ (1/6, 2/6…) tự đổi theo số câu.
 - `closing`: dòng luôn hiện ở cuối màn kết quả.
-- `shareText`: câu khi chia sẻ kết quả; `{name}` sẽ được thay bằng tên kiểu, ví dụ "Mình là Người Kiến tạo – còn bạn?".
 
 Quiz chạy hoàn toàn trên trình duyệt của người làm: không lưu và không gửi câu trả lời đi đâu.
 

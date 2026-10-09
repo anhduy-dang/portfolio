@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import quiz from "@/data/quiz.json";
+import { fireConfetti } from "@/lib/confetti";
 
 // Đếm điểm cho từng kiểu; hòa điểm thì chọn kiểu đứng trước trong data/quiz.json
 function getResult(picks) {
@@ -19,7 +20,6 @@ export default function Quiz() {
   const [index, setIndex] = useState(0);
   const [picks, setPicks] = useState([]); // kiểu đã chọn ở từng câu
   const [direction, setDirection] = useState("next");
-  const [shareNote, setShareNote] = useState("");
   const headingRef = useRef(null);
   const boxRef = useRef(null);
   const firstRender = useRef(true);
@@ -39,11 +39,17 @@ export default function Quiz() {
     }
   }, [stage, index]);
 
+  // Tung pháo hoa giấy khi hoàn thành quiz (tự bỏ qua nếu người xem bật giảm chuyển động)
+  useEffect(() => {
+    if (stage !== "result") return;
+    const stop = fireConfetti();
+    return stop;
+  }, [stage]);
+
   const start = () => {
     setPicks([]);
     setIndex(0);
     setDirection("next");
-    setShareNote("");
     setStage("question");
   };
 
@@ -63,38 +69,10 @@ export default function Quiz() {
 
   const { scores, winner } = getResult(picks);
 
-  const share = async () => {
-    const url = `${window.location.origin}${window.location.pathname}#quiz`;
-    const text = quiz.shareText.replace("{name}", winner.name);
-    if (navigator.share) {
-      try {
-        await navigator.share({ title: quiz.title, text, url });
-        return;
-      } catch (err) {
-        if (err?.name === "AbortError") return; // người dùng tự đóng bảng chia sẻ
-      }
-    }
-    const message = `${text} ${url}`;
-    try {
-      await navigator.clipboard.writeText(message);
-    } catch {
-      const area = document.createElement("textarea");
-      area.value = message;
-      area.setAttribute("readonly", "");
-      area.style.position = "fixed";
-      area.style.opacity = "0";
-      document.body.appendChild(area);
-      area.select();
-      document.execCommand("copy");
-      area.remove();
-    }
-    setShareNote("Đã copy link – dán vào nơi bạn muốn chia sẻ nhé!");
-  };
-
   const question = quiz.questions[index];
 
   return (
-    <section id="quiz" className="section section--alt">
+    <section id="quiz" className="section">
       <div className="container">
         <p className="eyebrow">Quiz</p>
         <h2>{quiz.title}</h2>
@@ -103,7 +81,12 @@ export default function Quiz() {
           {stage === "intro" && (
             <div className="quiz__screen" key="intro">
               <p className="quiz__intro" ref={headingRef} tabIndex={-1}>
-                {quiz.intro}
+                {quiz.introIcon && (
+                  <span className="quiz__intro-icon" aria-hidden="true">
+                    {quiz.introIcon}
+                  </span>
+                )}
+                <span>{quiz.intro}</span>
               </p>
               <button type="button" className="btn btn--primary" onClick={start}>
                 {quiz.startLabel}
@@ -192,16 +175,10 @@ export default function Quiz() {
                 <a href="#vi-tri" className="btn btn--primary">
                   Xem vị trí đang tuyển
                 </a>
-                <button type="button" className="btn btn--ghost" onClick={share}>
-                  Chia sẻ kết quả
-                </button>
                 <button type="button" className="quiz__back" onClick={start}>
                   ↻ Làm lại
                 </button>
               </div>
-              <p className="quiz__share-note" role="status">
-                {shareNote}
-              </p>
             </div>
           )}
         </div>

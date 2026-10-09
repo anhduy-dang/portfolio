@@ -1,8 +1,8 @@
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import About from "@/components/About";
-import Quiz from "@/components/Quiz";
 import Experience from "@/components/Experience";
+import Quiz from "@/components/Quiz";
 import Jobs from "@/components/Jobs";
 import Contact from "@/components/Contact";
 import profile from "@/data/profile.json";
@@ -16,8 +16,8 @@ export default function Home() {
       <main>
         <Hero />
         <About />
-        <Quiz />
         <Experience />
+        <Quiz />
         <Jobs data={jobsData} email={profile.contact.email} />
         <Contact />
       </main>
