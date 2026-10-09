@@ -1,8 +1,9 @@
 {
   "title": "Bạn có hợp văn hóa One Mount không?",
+  "introIcon": "🎉",
   "intro": "6 câu hỏi nhanh để khám phá phong cách làm việc của bạn – và xem bạn sẽ toả sáng ở đâu tại One Mount.",
   "startLabel": "Bắt đầu",
-  "disclaimer": "Chỉ để giải trí – không ảnh hưởng đến hồ sơ ứng tuyển của bạn.",
+  "disclaimer": "Quiz chỉ để khám phá bản thân – không ảnh hưởng đến hồ sơ ứng tuyển của bạn.",
   "types": [
     {
       "id": "A",
@@ -161,6 +162,5 @@
       ]
     }
   ],
-  "closing": "Dù bạn thuộc kiểu nào, One Mount đều cần những người như bạn.",
-  "shareText": "Mình là {name} – còn bạn?"
+  "closing": "Dù bạn thuộc kiểu nào, One Mount đều cần những người như bạn."
 }
