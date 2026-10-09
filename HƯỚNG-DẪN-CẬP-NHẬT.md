@@ -76,6 +76,18 @@ Muốn quay lại logo chữ: xoá `public/logo.png`. Muốn đổi chữ trong 
 1. Tải ảnh vào thư mục `public/`, ví dụ `public/avatar.jpg` (nên là ảnh vuông).
 2. Mở `data/profile.json`, sửa thành `"avatar": "/avatar.jpg"`.
 
+### Thông tin liên hệ
+
+Trong `data/profile.json`, mục `"contact"`:
+
+- `email`: địa chỉ email. Bấm vào thẻ Email sẽ hiện các nút: Sao chép email, Mở Gmail, Mở Outlook, và link "Mở ứng dụng email trên máy".
+- `emailSubject`: tiêu đề email điền sẵn khi mở Gmail, Outlook hoặc ứng dụng email.
+- `phone` (không bắt buộc): thêm dòng ví dụ `"phone": "0974 980 195"` để hiện lại thẻ Điện thoại. Trên máy tính, thẻ này hiện nút Sao chép số; trên điện thoại thì gọi thẳng.
+- `linkedin`, `facebook`: link trang cá nhân.
+- `zalo`: số Zalo cho nút "Gửi tin nhắn cho tôi".
+
+Để trống mục nào (`""`) thì thẻ đó tự ẩn.
+
 ---
 
 ## 4. Sửa quiz
