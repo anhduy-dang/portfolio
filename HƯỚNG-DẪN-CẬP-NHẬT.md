@@ -100,7 +100,32 @@ Mở `data/quiz.json`:
   - Muốn thêm câu: sao chép một khối câu hỏi rồi sửa. Thanh tiến độ (1/6, 2/6…) tự đổi theo số câu.
 - `closing`: dòng luôn hiện ở cuối màn kết quả.
 
-Quiz chạy hoàn toàn trên trình duyệt của người làm: không lưu và không gửi câu trả lời đi đâu.
+### Kết quả quiz gửi về Google Sheet
+
+Khi ứng viên trả lời xong câu cuối, website gửi ngầm (ẩn danh) về Google Sheet qua Google Apps Script:
+
+| Trường | Ý nghĩa |
+|---|---|
+| `sessionId` | Mã ngẫu nhiên 8 ký tự cho mỗi lượt làm (bấm "Làm lại" là lượt mới) |
+| `answers` | Đáp án từng câu, ví dụ `["A","B","C","D","A","B"]` |
+| `device` | "Điện thoại" (màn hình nhỏ hơn 768px) hoặc "Máy tính" |
+| `source` | Giá trị `utm_source` trên link, không có thì là "direct" |
+
+Không gửi tên, email hay thông tin cá nhân nào. Mẹo: khi chia sẻ link website, thêm `?utm_source=linkedin` (hoặc `facebook`, `zalo`…) vào cuối link để biết ứng viên đến từ đâu, ví dụ `https://ten-website.vercel.app/?utm_source=linkedin#quiz`.
+
+**Thêm biến môi trường trên Vercel (làm 1 lần):**
+
+1. Vào https://vercel.com → mở project **portfolio** → **Settings** → **Environment Variables** (menu bên trái).
+2. Điền:
+   - **Key:** `NEXT_PUBLIC_QUIZ_ENDPOINT`
+   - **Value:** địa chỉ Apps Script, dạng `https://script.google.com/.../exec`
+   - **Environments:** tick cả **Production** và **Preview**
+3. Bấm **Save**.
+4. **Quan trọng:** biến chỉ có hiệu lực từ lần deploy tiếp theo. Vào tab **Deployments** → bấm **⋯** ở bản deploy mới nhất → **Redeploy**, hoặc merge một PR mới.
+
+Nếu chưa thêm biến này (hoặc để trống), quiz vẫn chạy bình thường nhưng không gửi gì.
+
+**Lưu ý khi deploy Apps Script:** ở **Deploy → Manage deployments**, mục **Who has access** phải là **Anyone** (Bất kỳ ai). Nếu chọn "Anyone within One Mount", ứng viên bên ngoài công ty sẽ không gửi được (và website không báo lỗi, vì gửi ngầm).
 
 ## 5. Xem thử trên máy (không bắt buộc)
 

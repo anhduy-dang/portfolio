@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import quiz from "@/data/quiz.json";
 import { fireConfetti } from "@/lib/confetti";
+import { sendQuizResult } from "@/lib/quizReport";
 
 // Đếm điểm cho từng kiểu; hòa điểm thì chọn kiểu đứng trước trong data/quiz.json
 function getResult(picks) {
@@ -23,6 +24,7 @@ export default function Quiz() {
   const headingRef = useRef(null);
   const boxRef = useRef(null);
   const firstRender = useRef(true);
+  const sentRef = useRef(false); // mỗi lượt làm chỉ gửi kết quả 1 lần
 
   // Đưa focus tới tiêu đề mỗi khi đổi màn, giúp người dùng bàn phím/đọc màn hình
   useEffect(() => {
@@ -47,6 +49,7 @@ export default function Quiz() {
   }, [stage]);
 
   const start = () => {
+    sentRef.current = false;
     setPicks([]);
     setIndex(0);
     setDirection("next");
@@ -57,8 +60,15 @@ export default function Quiz() {
     const next = [...picks.slice(0, index), typeId];
     setPicks(next);
     setDirection("next");
-    if (index + 1 < total) setIndex(index + 1);
-    else setStage("result");
+    if (index + 1 < total) {
+      setIndex(index + 1);
+      return;
+    }
+    setStage("result");
+    if (!sentRef.current) {
+      sentRef.current = true;
+      sendQuizResult(next);
+    }
   };
 
   const back = () => {
